@@ -63,7 +63,6 @@ if "user_name" not in st.session_state:
 if "is_admin" not in st.session_state:
     st.session_state.is_admin = False
 
-st.title("🛒 JUMAS")
 st.subheader(" Juba Marketing System - Juba Food Supply")
 
 st.write("Connecting food suppliers and buyers in Juba. Search, Compare prices, chat on whatsApp.")
