@@ -3,7 +3,8 @@ from supabase import create_client
 
 st.set_page_config(page_title="JUMAS - Juba Marketing System", page_icon="🛒", layout="wide")
 
-st.markdown(""""
+
+st.markdown("""
 <style>
     .main { background-color: #F0F7FF; }
     h1 { color: #0B3D91 !important; text-align: center; font-size: 60x !important; }
@@ -21,7 +22,7 @@ st.markdown(""""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown(""""
+st.markdown("""
 <style>
     #MainMenu {visibility:hidden;}
     footer {visibility:hidden;}
