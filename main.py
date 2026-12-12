@@ -1,7 +1,39 @@
 import streamlit as st
 from supabase import create_client
 
-st.set_page_config(page_title="JUMAS - Juba Marketing System", page_icon="🍗", layout="centered")
+st.set_page_config(page_title="JUMAS - Juba Marketing System", page_icon="🛒", layout="wide")
+
+st.markdown(""""
+<style>
+    .main { background-color: #F0F7FF; }
+    h1 { color: #0B3D91 !important; text-align: center; font-size: 60x !important; }
+    h2, h3 { color: #0B3D91 !important; }
+    .stButton>button {
+        background-color:#008000;
+        color: white;
+        border-radius: 12px;
+        font-weight: bold;
+        border: none;
+        padding: 10px 20px;
+    }
+    .stButton>button:hover { background-color: #006400; color: #FFD700;}
+    .stTextInput>div>div>input { border: 2px solid #0B3D91; border-radius: 10px;}
+</style>
+""", unsafe_allow_html=True)
+
+st.markdown(""""
+<style>
+    #MainMenu {visibility:hidden;}
+    footer {visibility:hidden;}
+    header {visibility:hidden;}
+</style>
+""", unsafe_allow_html=True)
+
+st.markdown("# 🛒 JUMAS")
+st.markdown("<h3 style='text-align: center; color: #008000;'>Juba Marketing System - Fresh Food, Fast Delivery in Juba, South Sudan</h3>", unsafe_allow_html=True)
+st.markdown("<div style='background-color: #FFD700; height: 6px; border-radius: 5px;'></div>", unsafe_allow_html=True)
+st.markdown("")
+
 
 SUPABASE_URL = "https://svpsgatcybfrsolfepgw.supabase.co"
 SUPABASE_KEY = "sb_publishable_mvD5bziUuzEw0he0ZR-yyg_hEGpZtg5"
